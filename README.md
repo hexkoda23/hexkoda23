@@ -52,10 +52,10 @@ I built and manage Oyela at THCO: React, FastAPI, MongoDB, Claude, Stripe and Pa
 
 ## Code you can read
 
-**[Deep research agent](https://github.com/hexkoda23/Deep-research-agent)** · Python
+**[Deep research agent](https://github.com/hexkoda23/Deep-research-agent)** · Python<br>
 Breaks a question into smaller ones, searches the web, scores its sources, checks what is missing, then writes an answer with citations.
 
-**[Wallet transfer API](https://github.com/hexkoda23/wallet-money-transfer)** · C#, ASP.NET Core, PostgreSQL
+**[Wallet transfer API](https://github.com/hexkoda23/wallet-money-transfer)** · C#, ASP.NET Core, PostgreSQL<br>
 Moves money between wallets. Row locks stop two transfers from spending the same balance, and an idempotency key stops a retry from paying twice.
 
 ## What I work with
